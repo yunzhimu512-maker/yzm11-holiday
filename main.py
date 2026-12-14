@@ -1,5 +1,6 @@
 import os
 
+# The single entry line make.fun expects in /output/entry.txt (140 chars max).
 LINE = "Sock Reunion Day: pair the loneliest sock in your drawer with its long-lost twin, then wear them out together."
 
 
